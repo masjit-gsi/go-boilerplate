@@ -1,6 +1,6 @@
 CREATE TABLE IF NOT EXISTS public.c_menu_role
 (
-    id character varying(36) COLLATE pg_catalog."default" NOT NULL DEFAULT uuid_generate_v4(),
+    id character varying(36) COLLATE pg_catalog."default" NOT NULL,
     menu_id character varying(36) COLLATE pg_catalog."default",
     role_id character varying(36) COLLATE pg_catalog."default",
     permission character varying(50) COLLATE pg_catalog."default",
@@ -14,4 +14,4 @@ CREATE TABLE IF NOT EXISTS public.c_menu_role
         REFERENCES public.auth_role (id) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION
-);
+)

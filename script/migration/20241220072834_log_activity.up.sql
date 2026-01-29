@@ -1,6 +1,6 @@
 CREATE TABLE IF NOT EXISTS public.log_activity
 (
-    id uuid NOT NULL DEFAULT uuid_generate_v4(),
+    id character varying(36) COLLATE pg_catalog."default" NOT NULL,
     actions character varying(255) COLLATE pg_catalog."default",
     jam timestamp without time zone,
     keterangan text COLLATE pg_catalog."default",
